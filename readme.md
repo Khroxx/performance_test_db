@@ -2,6 +2,14 @@
 
 Shared PostgreSQL 17 database for all benchmark backends.
 
+## Repository map and clone URLs
+
+- `performance_test_angular` (frontend): `git@github.com:Khroxx/performance_test_angular.git`
+- `performance_test_go` (Go backend): `git@github.com:Khroxx/performance_test_go.git`
+- `performance_test_django` (Django Ninja backend): `git@github.com:Khroxx/performance_test__django`
+- `performance_test_java` (Spring Boot backend): `git@github.com:Khroxx/performance_test__java`
+- `performance_test_db` (shared PostgreSQL 17): `git@github.com:Khroxx/performance_test__db`
+
 ## Purpose
 
 This repo owns the shared schema and seed users used by:
